@@ -22,3 +22,7 @@ Concert, Location, Creator, Number of People to Attend, Who is attending, Concer
 * Update requests (should probably only be able to update attendees, maybe only increase number)
 * Attend (create attendee) concert ID, attendee user ID -> create in DB
 * Unattend (delete attendee) concert ID, attendee user ID -> delete in DB
+
+##Challenges
+* Getting song kick information ready to be turned into a request
+* Location based matching I'm not sure who we should do that
